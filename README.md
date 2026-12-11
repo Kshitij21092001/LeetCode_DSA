@@ -189,6 +189,7 @@ The sections below are maintained automatically as new problems are solved and s
 | [3756-concatenate-non-zero-digits-and-multiply-by-sum-ii](https://github.com/Kshitij21092001/LeetCode_DSA/tree/master/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/Kshitij21092001/LeetCode_DSA/tree/master/3863-minimum-operations-to-sort-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Kshitij21092001/LeetCode_DSA/tree/master/3884-first-matching-character-from-both-ends) |
+| [3983-subsequence-after-one-replacement](https://github.com/Kshitij21092001/LeetCode_DSA/tree/master/3983-subsequence-after-one-replacement) |
 ## Counting
 |  |
 | ------- |
@@ -507,6 +508,7 @@ The sections below are maintained automatically as new problems are solved and s
 | [3734-lexicographically-smallest-palindromic-permutation-greater-than-target](https://github.com/Kshitij21092001/LeetCode_DSA/tree/master/3734-lexicographically-smallest-palindromic-permutation-greater-than-target) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Kshitij21092001/LeetCode_DSA/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Kshitij21092001/LeetCode_DSA/tree/master/3884-first-matching-character-from-both-ends) |
+| [3983-subsequence-after-one-replacement](https://github.com/Kshitij21092001/LeetCode_DSA/tree/master/3983-subsequence-after-one-replacement) |
 ## Divide and Conquer
 |  |
 | ------- |
