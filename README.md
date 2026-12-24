@@ -620,6 +620,7 @@ The sections below are maintained automatically as new problems are solved and s
 |  |
 | ------- |
 | [0007-reverse-integer](https://github.com/Kshitij21092001/LeetCode_DSA/tree/master/0007-reverse-integer) |
+| [0319-bulb-switcher](https://github.com/Kshitij21092001/LeetCode_DSA/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Kshitij21092001/LeetCode_DSA/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Kshitij21092001/LeetCode_DSA/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0486-predict-the-winner](https://github.com/Kshitij21092001/LeetCode_DSA/tree/master/0486-predict-the-winner) |
@@ -940,4 +941,8 @@ The sections below are maintained automatically as new problems are solved and s
 |  |
 | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/Kshitij21092001/LeetCode_DSA/tree/master/2097-valid-arrangement-of-pairs) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Kshitij21092001/LeetCode_DSA/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
