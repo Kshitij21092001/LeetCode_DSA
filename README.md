@@ -319,6 +319,7 @@ The sections below are maintained automatically as new problems are solved and s
 | [3903-smallest-stable-index-i](https://github.com/Kshitij21092001/LeetCode_DSA/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/Kshitij21092001/LeetCode_DSA/tree/master/3904-smallest-stable-index-ii) |
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/Kshitij21092001/LeetCode_DSA/tree/master/3942-minimum-operations-to-sort-a-permutation) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Kshitij21092001/LeetCode_DSA/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Greedy
 |  |
 | ------- |
@@ -599,6 +600,7 @@ The sections below are maintained automatically as new problems are solved and s
 | [3756-concatenate-non-zero-digits-and-multiply-by-sum-ii](https://github.com/Kshitij21092001/LeetCode_DSA/tree/master/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii) |
 | [3903-smallest-stable-index-i](https://github.com/Kshitij21092001/LeetCode_DSA/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/Kshitij21092001/LeetCode_DSA/tree/master/3904-smallest-stable-index-ii) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Kshitij21092001/LeetCode_DSA/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Breadth-First Search
 |  |
 | ------- |
