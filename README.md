@@ -115,6 +115,7 @@ The sections below are maintained automatically as new problems are solved and s
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/Kshitij21092001/LeetCode_DSA/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/Kshitij21092001/LeetCode_DSA/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Kshitij21092001/LeetCode_DSA/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Kshitij21092001/LeetCode_DSA/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2262-total-appeal-of-a-string](https://github.com/Kshitij21092001/LeetCode_DSA/tree/master/2262-total-appeal-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/Kshitij21092001/LeetCode_DSA/tree/master/2295-replace-elements-in-an-array) |
 | [2747-count-zero-request-servers](https://github.com/Kshitij21092001/LeetCode_DSA/tree/master/2747-count-zero-request-servers) |
@@ -170,6 +171,7 @@ The sections below are maintained automatically as new problems are solved and s
 | [1844-replace-all-digits-with-characters](https://github.com/Kshitij21092001/LeetCode_DSA/tree/master/1844-replace-all-digits-with-characters) |
 | [1927-sum-game](https://github.com/Kshitij21092001/LeetCode_DSA/tree/master/1927-sum-game) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/Kshitij21092001/LeetCode_DSA/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Kshitij21092001/LeetCode_DSA/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/Kshitij21092001/LeetCode_DSA/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Kshitij21092001/LeetCode_DSA/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/Kshitij21092001/LeetCode_DSA/tree/master/2213-longest-substring-of-one-repeating-character) |
@@ -206,6 +208,7 @@ The sections below are maintained automatically as new problems are solved and s
 | [1054-distant-barcodes](https://github.com/Kshitij21092001/LeetCode_DSA/tree/master/1054-distant-barcodes) |
 | [1189-maximum-number-of-balloons](https://github.com/Kshitij21092001/LeetCode_DSA/tree/master/1189-maximum-number-of-balloons) |
 | [2029-stone-game-ix](https://github.com/Kshitij21092001/LeetCode_DSA/tree/master/2029-stone-game-ix) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Kshitij21092001/LeetCode_DSA/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/Kshitij21092001/LeetCode_DSA/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 | [3312-sorted-gcd-pair-queries](https://github.com/Kshitij21092001/LeetCode_DSA/tree/master/3312-sorted-gcd-pair-queries) |
 | [3518-smallest-palindromic-rearrangement-ii](https://github.com/Kshitij21092001/LeetCode_DSA/tree/master/3518-smallest-palindromic-rearrangement-ii) |
@@ -255,6 +258,7 @@ The sections below are maintained automatically as new problems are solved and s
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/Kshitij21092001/LeetCode_DSA/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Kshitij21092001/LeetCode_DSA/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2029-stone-game-ix](https://github.com/Kshitij21092001/LeetCode_DSA/tree/master/2029-stone-game-ix) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Kshitij21092001/LeetCode_DSA/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2071-maximum-number-of-tasks-you-can-assign](https://github.com/Kshitij21092001/LeetCode_DSA/tree/master/2071-maximum-number-of-tasks-you-can-assign) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Kshitij21092001/LeetCode_DSA/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Kshitij21092001/LeetCode_DSA/tree/master/2089-find-target-indices-after-sorting-array) |
