@@ -445,6 +445,7 @@ The sections below are maintained automatically as new problems are solved and s
 |  |
 | ------- |
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/Kshitij21092001/LeetCode_DSA/tree/master/0947-most-stones-removed-with-same-row-or-column) |
+| [1791-find-center-of-star-graph](https://github.com/Kshitij21092001/LeetCode_DSA/tree/master/1791-find-center-of-star-graph) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Kshitij21092001/LeetCode_DSA/tree/master/2097-valid-arrangement-of-pairs) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/Kshitij21092001/LeetCode_DSA/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
 | [2685-count-the-number-of-complete-components](https://github.com/Kshitij21092001/LeetCode_DSA/tree/master/2685-count-the-number-of-complete-components) |
